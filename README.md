@@ -2,44 +2,67 @@
 
 **Data Science Graduate | Aspiring Data Analyst**
 
-I enjoy working with data to uncover patterns, understand trends and communicate insights through analysis and visualisation. I'm building practical projects across data analytics, business intelligence and machine learning.
+I'm a Data Science graduate interested in data analytics, business intelligence and data-driven problem solving. I enjoy exploring datasets, identifying patterns, building dashboards and communicating insights through visualisations.
 
 ## About Me
 
 - 🎓 B.Sc. in Data Science graduate
 - 📊 Interested in Data Analytics, Business Intelligence and data visualisation
-- 🧰 Hands-on experience with Python, Excel, Power BI and data analysis workflows
-- 🌱 Currently strengthening my SQL and analytics skills
-- 💼 Open to entry-level Data Analyst and BI opportunities
+- 💻 Working with Python, SQL, Excel and Power BI
+- 🌱 Continuously strengthening my analytical and technical skills
+- 💼 Interested in entry-level Data Analyst and BI opportunities
 
 ## Skills & Tools
 
-**Programming and data analysis:** Python, Pandas, NumPy, R
+- **Programming & Data:** Python, SQL, R, Pandas, NumPy
+- **Analytics & Visualisation:** Microsoft Excel, Power BI, Tableau, Matplotlib, Seaborn, EDA, Data Cleaning, Reporting
+- **Machine Learning & Big Data:** Predictive Modelling, Supervised and Unsupervised Learning, PySpark
+- **Tools & Databases:** Jupyter Notebook, Google Colab, Streamlit, Git, GitHub, MySQL, PostgreSQL, SQLite
 
-**Data visualisation and BI:** Power BI, Tableau, Excel, Matplotlib, Seaborn, Chart.js
+## Projects
 
-**Databases and workflow:** SQL, MySQL, Git, GitHub
+### [Electric Vehicle Sales Analysis by State in India](https://github.com/dhrriti-29/Electric_Vehicle_Sales_by_State_in_India)
+Analysis of electric vehicle sales across Indian states, years and vehicle classifications using Python, data analysis and visualisation, with a Random Forest regression experiment.
 
-**Apps and development:** Flask, Streamlit, Jupyter Notebook
+### [Climate Temperature Predictor](https://github.com/dhrriti-29/climate-temp-predictor)
+A climate-data project exploring temperature-related patterns and experimental machine-learning predictions, with a Streamlit interface.
 
-## Featured Projects
-
-### [VAHAN Vehicle Registration Analytics Dashboard](https://github.com/dhrriti-29/VAHAN-Dashboard)
-An interactive dashboard project exploring vehicle registration trends in India, including manufacturer performance, vehicle categories, fuel distribution and EV indicators. Built with Python, Flask, Pandas and Chart.js. The data collection workflow is being developed through regular snapshots.
-
-### [Electric Vehicle Sales Analysis in India](https://github.com/dhrriti-29/Electric_Vehicle_Sales_by_State_in_India)
-Explores EV sales across Indian states, years and vehicle classifications using Python, Pandas and visualisation libraries, with a Random Forest regression experiment.
-
-### [Climate Change Temperature Prediction](https://github.com/dhrriti-29/climate-temp-predictor)
-Climate data exploration and experimental temperature-anomaly prediction using Python, machine-learning models and a Streamlit interface.
+### [AttendVision – AI-Based Automated Attendance System](https://github.com/dhrriti-29/face-recognition-attendance-system)
+A computer-vision attendance system project exploring face recognition and automated attendance tracking.
 
 ### [Life Expectancy Analysis](https://github.com/dhrriti-29/Life_Expectency)
-A Jupyter Notebook project working with country-level life expectancy, health, demographic, education and economic indicators, including data cleaning with Pandas.
+Exploratory analysis of country-level life expectancy and related health, demographic, education and economic indicators using Python.
+
+### [Healthcare Recommendation System](https://github.com/dhrriti-29/healthcare-recommendation)
+A healthcare-focused recommendation project.
+
+### [Drugs Side Effects and Medical Condition](https://github.com/dhrriti-29/Drugs-Side-Effects_and_Medical_Condition)
+A project exploring information related to medicines, side effects and medical conditions.
+
+## Current Work
+
+### [VAHAN – Vehicle Registration Analytics Dashboard](https://github.com/dhrriti-29/VAHAN-Dashboard)
+Developing a dashboard using Python, Flask, Pandas and Chart.js to explore vehicle registration trends in India, including manufacturer performance, vehicle categories, fuel distribution and EV indicators. The data collection workflow uses regular snapshots to build a view of reported registration trends over time.
+
+## Certifications
+
+- Power BI Certification – June 2024
+- Advanced Excel Training – edept
+- Advanced Python Certification – edept
+- Git and GitHub – ExcelR Edtech Pvt. Ltd. | January–February 2024
+- DLLE Certificate of Extension Work – University of Mumbai
+
+## Activities
+
+**University of Mumbai – DLLE Extension Work Programme**  
+Student Volunteer & Representative | 2023–2024
+
+Completed 120+ hours of extension work involving digital literacy, entrepreneurship and women empowerment initiatives.
 
 ## Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/dhrriti-salian/)
-- [GitHub](https://github.com/dhrriti-29)
+- **LinkedIn:** [linkedin.com/in/dhrriti-salian](https://www.linkedin.com/in/dhrriti-salian/)
+- **GitHub:** [github.com/dhrriti-29](https://github.com/dhrriti-29)
 
 ---
 
